@@ -10,6 +10,8 @@ The current package entry point is the highest versioned source in this reposito
 npm install json-renderers-build-form
 ```
 
+Package listing: [json-renderers-build-form on npm](https://www.npmjs.com/package/json-renderers-build-form). Browse the [published docs](https://keshavsoft.github.io/json-renderers-build-form/) for the Monaco sample and data-flow guide.
+
 ## Render a form
 
 ```js
