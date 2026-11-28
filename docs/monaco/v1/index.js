@@ -3,7 +3,7 @@ import data from "./data.json" with { type: "json" };
 
 const start = () => {
     try {
-        // 1. Initial Render of the complete Table Simple
+        // Render the form.simple container from the supplied columns.
         window.ks.jsonRenderers.build.form.render({
             type: "simple",
             data,
@@ -13,7 +13,7 @@ const start = () => {
             appendPosition: "replace"
         });
     } catch (err) {
-        console.error("Error in table.simple:", err);
+        console.error("Error in form.simple:", err);
     }
 };
 
