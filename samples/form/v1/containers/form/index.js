@@ -8,14 +8,6 @@ const start = () => {
             type: "simple",
             data,
             columns,
-            options: {
-                search: {
-                    showLabel: true,
-                    showHelper: true,
-                    showInput: true
-                },
-                serial: true
-            },
             targetHtmlId: "dom-render-container",
             classToApply: "",
             appendPosition: "replace"

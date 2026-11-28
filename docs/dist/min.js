@@ -5041,20 +5041,19 @@ var Nn = (e) => typeof e == "object" && !!e && !Array.isArray(e), Pn = Array.fro
 };
 zn(Bn);
 // src/v10/index.js
-var Vn = ({ type: e, data: t, columns: n, options: r, targetHtmlId: i, classToApply: a = "", appendPosition: o = "replace", showLog: s }) => re({
+var Vn = ({ type: e, data: t, columns: n, targetHtmlId: r, classToApply: i = "", appendPosition: a = "replace", showLog: o }) => re({
 	jsonSpec: Bn({
 		instructionMainKey: "form",
 		instructionSubKey: e,
 		data: {
 			columns: n,
 			data: t
-		},
-		options: r
+		}
 	}),
-	targetHtmlId: i,
-	appendPosition: o,
-	classToApply: a,
-	showLog: s
+	targetHtmlId: r,
+	appendPosition: a,
+	classToApply: i,
+	showLog: o
 });
 v(Vn);
 export { Vn as default, Vn as render };

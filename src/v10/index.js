@@ -6,7 +6,6 @@ const render = ({
     type,
     data,
     columns,
-    options,
     targetHtmlId,
     classToApply = "",
     appendPosition = "replace",
@@ -15,8 +14,7 @@ const render = ({
     const spec = runInstructions({
         instructionMainKey: "form",
         instructionSubKey: type,
-        data: { columns, data },
-        options
+        data: { columns, data }
     });
 
     const dom = jsonToDom({
