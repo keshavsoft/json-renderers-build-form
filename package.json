@@ -1,6 +1,6 @@
 {
   "name": "json-renderers-build-form",
-  "version": "1.10.2",
+  "version": "1.10.3",
   "description": "Focused form specification builder for json-renderers, assembling form fields, rows, and action bars into JSON-to-DOM specs",
   "type": "module",
   "main": "src/index.js",
@@ -27,7 +27,7 @@
   "author": "KeshavSoft",
   "license": "MIT",
   "dependencies": {
-    "@keshavsoft/json-to-dom": "^42.1.6",
+    "@keshavsoft/json-to-dom": "^43.1.1",
     "json-renderers-run-instructions": "^1.22.3"
   },
   "devDependencies": {}
